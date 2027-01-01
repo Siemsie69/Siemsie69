@@ -34,7 +34,7 @@ I design and build modern, user-friendly websites and web applications with a cl
 
 Outside of code I photograph cars, animals, and nature with my Nikon Z6 II. Same eye for detail, different medium. Check out my Instagram for some of my Pictures. Feel free to contact if you would like to have a shoot.
 
----
+<!-- ---
 
 ## `> stack`
 
@@ -51,7 +51,7 @@ Outside of code I photograph cars, animals, and nature with my Nikon Z6 II. Same
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square)
 
-</div>
+</div> -->
 
 ---
 
